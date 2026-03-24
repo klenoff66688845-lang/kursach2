@@ -1,0 +1,44 @@
+﻿<Window x:Class="FitnessClub.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Fitness Club - Вход" Height="500" Width="400"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#1a1a2e">
+
+    <Grid Margin="40">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+      
+        <StackPanel Grid.Row="0" HorizontalAlignment="Center" Margin="0,0,0,40">
+            <TextBlock Text="🏋️" FontSize="48" HorizontalAlignment="Center"/>
+            <TextBlock Text="Fitness Club" FontSize="28" FontWeight="Bold" 
+                       Foreground="#e94560" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+            <TextBlock Text="Система управления" FontSize="14" 
+                       Foreground="#a0a0a0" HorizontalAlignment="Center"/>
+        </StackPanel>
+
+        
+        <StackPanel Grid.Row="1" VerticalAlignment="Center">
+            <TextBlock Text="Логин" Foreground="#a0a0a0" Margin="0,0,0,8"/>
+            <TextBox x:Name="txtLogin" Margin="0,0,0,20"/>
+
+            <TextBlock Text="Пароль" Foreground="#a0a0a0" Margin="0,0,0,8"/>
+            <PasswordBox x:Name="txtPassword" Margin="0,0,0,20"/>
+
+            <TextBlock x:Name="txtError" Text="Неверный логин или пароль" 
+                       Foreground="#e94560" Visibility="Collapsed" 
+                       Margin="0,0,0,20" TextWrapping="Wrap"/>
+
+            <Button Content="Войти" Click="btnLogin_Click" 
+                    HorizontalAlignment="Stretch"/>
+        </StackPanel>
+
+      
+        
+    </Grid>
+</Window>
